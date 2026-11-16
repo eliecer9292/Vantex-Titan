@@ -2,8 +2,8 @@
   "version": "1.9",
   "publishedAt": "2026-11-15T00:00:00Z",
   "url": "https://github.com/eliecer9292/Vantex-Titan/releases/download/v1.9/v1.9.zip",
-  "sha256": "B5E59C4765CF95FCEAC8B33C2DD68840F1F56DF23E79C04663258E65281E6C99",
+  "sha256": "6B5440E7E60A7C55E8A9BDF04059F080E9DAAA6755A4F4F0C731BB1BAD9025B7",
   "notas": "**Notas de la actualización · v1.9**\n\n**Motor IA Titán.** Detección y trackeo mucho más precisos: el aim se pega con más fuerza al objetivo, responde más rápido y reduce fallos, fantasmas y pérdida de blanco.\n\n**Rendimiento.** Arranque más rápido y código optimizado para bajar el consumo de RAM/VRAM sin sacrificar fluidez.\n\n**Auto Placa.** Corregido el flujo completo: ahora funciona de forma estable y fiable en partida.\n\n**Macros.** Integración completa del **auto-recarga** del arma con el motor (sincronización limpia y comportamiento consistente).\n\n**Mandos.** Lista ampliada de controladores compatibles del mercado gamer.\n\n**Interfaz.** Reorganización parcial de la UI y textos más claros (menos confusión al configurar).",
-  "aviso": "**Nueva versión v1.9**\n\n**IA Titán:** trackeo más preciso y rápido, aim más pegajoso y menos errores/fantasmas.\n\n**Rendimiento:** abre más rápido y consume menos RAM/VRAM.\n\n**Auto Placa + auto-recarga:** funcionamiento corregido e integración sólida.\n\n**Más mandos compatibles** y UI más clara.\n\nPulsa **Actualizar** para instalar.",
+  "aviso": "**Nueva versión v1.9**\n\n**IA Titán:** seguimiento más preciso y rápido, aim más pegajoso y menos errores/fantasmas.\n\n**Rendimiento:** abre más rápido y consume menos RAM/VRAM.\n\n**Auto Placa + auto-recarga:** funcionamiento corregido e integración sólida.\n\n**Más mandos compatibles** y UI más clara.\n\nPulsa **Actualizar** para instalar.",
   "history": []
 }
